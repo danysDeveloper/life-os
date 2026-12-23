@@ -466,6 +466,7 @@ export function TodayScreen() {
       <SectionList
         sections={sections}
         keyExtractor={(item) => item.id}
+        style={{ flex: 1 }}
         renderItem={renderTask}
         renderSectionHeader={({ section }) => (
           <SectionLabel label={section.title} count={section.data.length} />

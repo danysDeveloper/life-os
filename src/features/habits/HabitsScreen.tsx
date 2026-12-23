@@ -169,6 +169,7 @@ export function HabitsScreen() {
       <FlatList
         data={habits}
         keyExtractor={(item) => item.id}
+        style={{ flex: 1 }}
         renderItem={renderHabit}
         ItemSeparatorComponent={() => (
           <View
