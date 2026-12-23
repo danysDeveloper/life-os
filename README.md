@@ -22,11 +22,9 @@ Pensada para uso personal diario, sin sincronización en la nube: la privacidad 
 
 ## Capturas
 
-Capturas de pantalla reales próximamente en `docs/screenshots/`. Mientras tanto, la forma más fiel de ver la UI es ejecutarla:
-
-```bash
-npx expo start --web   # revisión rápida en el navegador
-```
+| Hoy | Hábitos | Enfoque | Dinero | Ajustes |
+| --- | --- | --- | --- | --- |
+| ![Hoy](docs/screenshots/hoy.png) | ![Hábitos](docs/screenshots/habitos.png) | ![Enfoque](docs/screenshots/enfoque.png) | ![Dinero](docs/screenshots/dinero.png) | ![Ajustes](docs/screenshots/ajustes.png) |
 
 ## Características principales
 
